@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.0](https://github.com/dreadster3/youtube-mcp/compare/v0.5.0...v0.6.0) (2026-12-06)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency fastmcp to v4.2.7 ([#45](https://github.com/dreadster3/youtube-mcp/issues/45)) ([d3676b1](https://github.com/dreadster3/youtube-mcp/commit/d3676b1d9c5b4f9b0654d76fc7a54ffe9cf9f2b6))
+
 ## [0.5.0](https://github.com/dreadster3/youtube-mcp/compare/v0.4.0...v0.5.0) (2026-10-24)
 
 
